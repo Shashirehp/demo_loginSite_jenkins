@@ -9,7 +9,8 @@ export default defineConfig({
   use: {
     baseURL: process.env.BASE_URL ?? 'https://dipakpardeshi7.github.io/Jenkins_project/',
     trace: 'retain-on-failure',
-    screenshot: 'only-on-failure'
+    screenshot: 'only-on-failure',
+    video: 'on'
   },
   projects: [{ name: 'chromium', use: { ...devices['Desktop Chrome'] } }]
 });
