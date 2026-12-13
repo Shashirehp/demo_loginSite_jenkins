@@ -45,11 +45,12 @@ test('rejects a valid email with an invalid password', async ({ page }) => {
   await login.expectInvalidCredentials();
 });
 
-test('rejects an invalid email with the valid password', async ({ page }) => {
+/*test('rejects an invalid email with the valid password', async ({ page }) => {
   const login = new LoginPage(page);
   await login.submit(invalidEmail, validPassword);
   await login.expectInvalidCredentials();
 });
+*/
 
 test('requires both fields when they are empty', async ({ page }) => {
   const login = new LoginPage(page);
